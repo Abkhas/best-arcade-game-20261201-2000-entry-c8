@@ -5,3 +5,4 @@ output/
 out/
 *.log
 .DS_Store
+render-manifest.json
