@@ -1,0 +1,1737 @@
+{
+  "FIELD": {
+    "width": 1280,
+    "height": 720
+  },
+  "SAVE_STATE": {
+    "wave": 6,
+    "wavesTotal": 9,
+    "waveName": "TIDEFALL",
+    "score": 52480,
+    "best": 55900,
+    "runs": 61,
+    "lives": 1,
+    "shards": 74,
+    "hull": 59,
+    "multiplier": 17,
+    "maxMultiplier": 16,
+    "bossHp": 3,
+    "bossHpMax": 5,
+    "timerSeconds": 29,
+    "tideDirection": "RIGHT",
+    "tideCountdownSeconds": 2
+  },
+  "LEDGER": [
+    {
+      "label": "SLINGSHOT CHAIN",
+      "amount": 15200
+    },
+    {
+      "label": "STAR SHARDS",
+      "amount": 11300
+    },
+    {
+      "label": "TIDE RIDES",
+      "amount": 8900
+    },
+    {
+      "label": "WAVE CLEARS",
+      "amount": 6200
+    },
+    {
+      "label": "BOSS DAMAGE",
+      "amount": 5400
+    },
+    {
+      "label": "FLARE DODGES",
+      "amount": 3600
+    },
+    {
+      "label": "ORBIT HARVESTS",
+      "amount": 1880
+    }
+  ],
+  "ledgerTotal": 52480,
+  "WAVE_NAMES": [
+    "DRIFT",
+    "SHOWER",
+    "THE KING",
+    "CROSSWIND",
+    "ROCK STORM",
+    "TIDEFALL",
+    "FLARE RUN",
+    "THE KING RETURNS",
+    "DAWN"
+  ],
+  "BOSS": {
+    "name": "THE VOID KING",
+    "phases": [
+      "PULL",
+      "SPIN",
+      "DEVOUR"
+    ],
+    "volleyRocks": 12,
+    "hpMax": 5
+  },
+  "FLARES": {
+    "incoming": 2,
+    "countdownSeconds": 8
+  },
+  "TIDE": {
+    "cycleSeconds": 12,
+    "warnSeconds": 2,
+    "surgeSeconds": 3,
+    "slingshotPay": 2,
+    "rideCostShards": 8,
+    "rideSpeed": 1.5,
+    "rideMultPerSecond": 1
+  },
+  "PLANETS": [
+    {
+      "name": "AURELIA",
+      "x": 330,
+      "y": 330,
+      "r": 86,
+      "ring": 150,
+      "rim": "#ffb347"
+    },
+    {
+      "name": "CINNABAR",
+      "x": 900,
+      "y": 260,
+      "r": 74,
+      "ring": 132,
+      "rim": "#ff6b35"
+    },
+    {
+      "name": "UMBRA",
+      "x": 880,
+      "y": 590,
+      "r": 55,
+      "ring": 105,
+      "rim": "#b388ff"
+    }
+  ],
+  "COLOURS": {
+    "skyTop": "#1a0b2e",
+    "skyMid": "#3b115f",
+    "horizon": "#ff5e1a",
+    "horizonGlow": "#ffb347",
+    "gold": "#ffd166",
+    "ember": "#ffcf3f",
+    "shard": "#fff3b0",
+    "rock": "#241a2e",
+    "rockRim": "#ff3b30"
+  },
+  "BURST_COST": 10,
+  "ORBIT_LOCK_COST": 5,
+  "HULL_PER_SHARD": 1,
+  "COVER_RULE": "SLINGSHOT THE PLANETS — THE CLOSER, THE FASTER. EAT THE SHARDS. DO NOT TOUCH THE DARK.",
+  "shots": [
+    {
+      "name": "01-cover.jpg",
+      "shot": "cover",
+      "world": {
+        "time": 0,
+        "wave": 6,
+        "waveTime": 29,
+        "score": 52480,
+        "best": 55900,
+        "runs": 61,
+        "lives": 1,
+        "shards": 74,
+        "hull": 59,
+        "multiplier": 17,
+        "maxMultiplier": 16,
+        "bossHp": 3,
+        "bossPhase": "PULL",
+        "bossPhaseTime": 4,
+        "slingshotCount": 0,
+        "tide": {
+          "phase": "warn",
+          "t": 2,
+          "direction": "RIGHT",
+          "riding": false
+        },
+        "tideClock": 0,
+        "ember": {
+          "x": 430,
+          "y": 280,
+          "vx": 0,
+          "vy": 0,
+          "angle": 0.6,
+          "trail": [
+            {
+              "x": 178,
+              "y": 396.4759856338102
+            },
+            {
+              "x": 192,
+              "y": 393.0706397863367
+            },
+            {
+              "x": 206,
+              "y": 390.60140954179406
+            },
+            {
+              "x": 220,
+              "y": 388.3529859783871
+            },
+            {
+              "x": 234,
+              "y": 385.57519965446784
+            },
+            {
+              "x": 248,
+              "y": 381.60145586864184
+            },
+            {
+              "x": 262,
+              "y": 375.9539753060301
+            },
+            {
+              "x": 276,
+              "y": 368.4192248866742
+            },
+            {
+              "x": 290,
+              "y": 359.08162994369513
+            },
+            {
+              "x": 304,
+              "y": 348.31024531953824
+            },
+            {
+              "x": 318,
+              "y": 336.70048972113096
+            },
+            {
+              "x": 332,
+              "y": 324.98014219812916
+            },
+            {
+              "x": 346,
+              "y": 313.89444183338617
+            },
+            {
+              "x": 360,
+              "y": 304.0884308780918
+            },
+            {
+              "x": 374,
+              "y": 296.0051167635019
+            },
+            {
+              "x": 388,
+              "y": 289.81553096839326
+            },
+            {
+              "x": 402,
+              "y": 285.3917269092057
+            },
+            {
+              "x": 416,
+              "y": 282.3269798922962
+            }
+          ]
+        },
+        "planets": [
+          {
+            "name": "AURELIA",
+            "x": 330,
+            "y": 330,
+            "r": 86,
+            "ring": 150,
+            "rim": "#ffb347",
+            "orbitAngle": 3.94002177001874
+          },
+          {
+            "name": "CINNABAR",
+            "x": 900,
+            "y": 260,
+            "r": 74,
+            "ring": 132,
+            "rim": "#ff6b35",
+            "orbitAngle": 0.017189043124069887
+          },
+          {
+            "name": "UMBRA",
+            "x": 880,
+            "y": 590,
+            "r": 55,
+            "ring": 105,
+            "rim": "#b388ff",
+            "orbitAngle": 3.314047491791736
+          }
+        ],
+        "shardsArr": [
+          {
+            "x": 230,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 300,
+            "y": 160,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 380,
+            "y": 240,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 470,
+            "y": 170,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 560,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 700,
+            "y": 150,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 780,
+            "y": 220,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 830,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1060,
+            "y": 180,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1120,
+            "y": 260,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 250,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 340,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 760,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 840,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1080,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 180,
+            "y": 540,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 280,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 720,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 900,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1150,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 620,
+            "y": 300,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1020,
+            "y": 340,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          }
+        ],
+        "rocks": [
+          {
+            "x": 250,
+            "y": 300,
+            "r": 14,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 560,
+            "y": 360,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 820,
+            "y": 330,
+            "r": 16,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1020,
+            "y": 430,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 180,
+            "y": 480,
+            "r": 11,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 700,
+            "y": 540,
+            "r": 15,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1120,
+            "y": 380,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 430,
+            "y": 420,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          }
+        ],
+        "flares": [
+          {
+            "x": 240,
+            "y": 180,
+            "dx": 1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          },
+          {
+            "x": 1040,
+            "y": 170,
+            "dx": -1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          }
+        ],
+        "flareTimer": 9,
+        "burst": {
+          "charges": 0
+        },
+        "orbitLock": {
+          "active": false,
+          "planet": null,
+          "timer": 0,
+          "banked": 0
+        },
+        "events": [
+          "SLINGSHOT! x17 — AURELIA",
+          "TIDE SURGE IN 2s ->",
+          "SHARD +850"
+        ],
+        "gameOver": null,
+        "waveClear": false
+      }
+    },
+    {
+      "name": "02-pick.jpg",
+      "shot": "pick",
+      "world": {
+        "time": 0,
+        "wave": 6,
+        "waveTime": 29,
+        "score": 52480,
+        "best": 55900,
+        "runs": 61,
+        "lives": 1,
+        "shards": 74,
+        "hull": 59,
+        "multiplier": 17,
+        "maxMultiplier": 16,
+        "bossHp": 3,
+        "bossPhase": "PULL",
+        "bossPhaseTime": 4,
+        "slingshotCount": 0,
+        "tide": {
+          "phase": "warn",
+          "t": 2,
+          "direction": "RIGHT",
+          "riding": false
+        },
+        "tideClock": 0,
+        "ember": {
+          "x": 430,
+          "y": 280,
+          "vx": 0,
+          "vy": 0,
+          "angle": 0.6,
+          "trail": [
+            {
+              "x": 178,
+              "y": 396.4759856338102
+            },
+            {
+              "x": 192,
+              "y": 393.0706397863367
+            },
+            {
+              "x": 206,
+              "y": 390.60140954179406
+            },
+            {
+              "x": 220,
+              "y": 388.3529859783871
+            },
+            {
+              "x": 234,
+              "y": 385.57519965446784
+            },
+            {
+              "x": 248,
+              "y": 381.60145586864184
+            },
+            {
+              "x": 262,
+              "y": 375.9539753060301
+            },
+            {
+              "x": 276,
+              "y": 368.4192248866742
+            },
+            {
+              "x": 290,
+              "y": 359.08162994369513
+            },
+            {
+              "x": 304,
+              "y": 348.31024531953824
+            },
+            {
+              "x": 318,
+              "y": 336.70048972113096
+            },
+            {
+              "x": 332,
+              "y": 324.98014219812916
+            },
+            {
+              "x": 346,
+              "y": 313.89444183338617
+            },
+            {
+              "x": 360,
+              "y": 304.0884308780918
+            },
+            {
+              "x": 374,
+              "y": 296.0051167635019
+            },
+            {
+              "x": 388,
+              "y": 289.81553096839326
+            },
+            {
+              "x": 402,
+              "y": 285.3917269092057
+            },
+            {
+              "x": 416,
+              "y": 282.3269798922962
+            }
+          ]
+        },
+        "planets": [
+          {
+            "name": "AURELIA",
+            "x": 330,
+            "y": 330,
+            "r": 86,
+            "ring": 150,
+            "rim": "#ffb347",
+            "orbitAngle": 3.94002177001874
+          },
+          {
+            "name": "CINNABAR",
+            "x": 900,
+            "y": 260,
+            "r": 74,
+            "ring": 132,
+            "rim": "#ff6b35",
+            "orbitAngle": 0.017189043124069887
+          },
+          {
+            "name": "UMBRA",
+            "x": 880,
+            "y": 590,
+            "r": 55,
+            "ring": 105,
+            "rim": "#b388ff",
+            "orbitAngle": 3.314047491791736
+          }
+        ],
+        "shardsArr": [
+          {
+            "x": 230,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 300,
+            "y": 160,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 380,
+            "y": 240,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 470,
+            "y": 170,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 560,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 700,
+            "y": 150,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 780,
+            "y": 220,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 830,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1060,
+            "y": 180,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1120,
+            "y": 260,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 250,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 340,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 760,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 840,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1080,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 180,
+            "y": 540,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 280,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 720,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 900,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1150,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 620,
+            "y": 300,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1020,
+            "y": 340,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          }
+        ],
+        "rocks": [
+          {
+            "x": 250,
+            "y": 300,
+            "r": 14,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 560,
+            "y": 360,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 820,
+            "y": 330,
+            "r": 16,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1020,
+            "y": 430,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 180,
+            "y": 480,
+            "r": 11,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 700,
+            "y": 540,
+            "r": 15,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1120,
+            "y": 380,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 430,
+            "y": 420,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          }
+        ],
+        "flares": [
+          {
+            "x": 240,
+            "y": 180,
+            "dx": 1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          },
+          {
+            "x": 1040,
+            "y": 170,
+            "dx": -1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          }
+        ],
+        "flareTimer": 9,
+        "burst": {
+          "charges": 0
+        },
+        "orbitLock": {
+          "active": false,
+          "planet": null,
+          "timer": 0,
+          "banked": 0
+        },
+        "events": [
+          "SLINGSHOT! x17 — AURELIA",
+          "TIDE SURGE IN 2s ->",
+          "SHARD +850"
+        ],
+        "gameOver": null,
+        "waveClear": false
+      }
+    },
+    {
+      "name": "03-gameover.jpg",
+      "shot": "gameover",
+      "world": {
+        "time": 0,
+        "wave": 6,
+        "waveTime": 29,
+        "score": 52480,
+        "best": 55900,
+        "runs": 61,
+        "lives": 1,
+        "shards": 74,
+        "hull": 59,
+        "multiplier": 17,
+        "maxMultiplier": 16,
+        "bossHp": 3,
+        "bossPhase": "SPIN",
+        "bossPhaseTime": 4,
+        "slingshotCount": 0,
+        "tide": {
+          "phase": "calm",
+          "t": 7,
+          "direction": "RIGHT",
+          "riding": false
+        },
+        "tideClock": 0,
+        "ember": {
+          "x": 330,
+          "y": 330,
+          "vx": 0,
+          "vy": 0,
+          "angle": 0.9,
+          "trail": [
+            {
+              "x": 190,
+              "y": 409.08162994369513
+            },
+            {
+              "x": 204,
+              "y": 398.31024531953824
+            },
+            {
+              "x": 218,
+              "y": 386.70048972113096
+            },
+            {
+              "x": 232,
+              "y": 374.98014219812916
+            },
+            {
+              "x": 246,
+              "y": 363.89444183338617
+            },
+            {
+              "x": 260,
+              "y": 354.0884308780918
+            },
+            {
+              "x": 274,
+              "y": 346.0051167635019
+            },
+            {
+              "x": 288,
+              "y": 339.81553096839326
+            },
+            {
+              "x": 302,
+              "y": 335.3917269092057
+            },
+            {
+              "x": 316,
+              "y": 332.3269798922962
+            }
+          ]
+        },
+        "planets": [
+          {
+            "name": "AURELIA",
+            "x": 330,
+            "y": 330,
+            "r": 86,
+            "ring": 150,
+            "rim": "#ffb347",
+            "orbitAngle": 3.94002177001874
+          },
+          {
+            "name": "CINNABAR",
+            "x": 900,
+            "y": 260,
+            "r": 74,
+            "ring": 132,
+            "rim": "#ff6b35",
+            "orbitAngle": 0.017189043124069887
+          },
+          {
+            "name": "UMBRA",
+            "x": 880,
+            "y": 590,
+            "r": 55,
+            "ring": 105,
+            "rim": "#b388ff",
+            "orbitAngle": 3.314047491791736
+          }
+        ],
+        "shardsArr": [
+          {
+            "x": 230,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 300,
+            "y": 160,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 380,
+            "y": 240,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 470,
+            "y": 170,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 560,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 700,
+            "y": 150,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 780,
+            "y": 220,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 830,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1060,
+            "y": 180,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1120,
+            "y": 260,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 250,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 340,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 760,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 840,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 980,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1080,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 180,
+            "y": 540,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 280,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 720,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 900,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1150,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 620,
+            "y": 300,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1020,
+            "y": 340,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          }
+        ],
+        "rocks": [
+          {
+            "x": 250,
+            "y": 300,
+            "r": 14,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 560,
+            "y": 360,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 820,
+            "y": 330,
+            "r": 16,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1020,
+            "y": 430,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 180,
+            "y": 480,
+            "r": 11,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 700,
+            "y": 540,
+            "r": 15,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1120,
+            "y": 380,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 430,
+            "y": 420,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          }
+        ],
+        "flares": [
+          {
+            "x": 240,
+            "y": 180,
+            "dx": 1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          },
+          {
+            "x": 1040,
+            "y": 170,
+            "dx": -1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          }
+        ],
+        "flareTimer": 9,
+        "burst": {
+          "charges": 0
+        },
+        "orbitLock": {
+          "active": false,
+          "planet": null,
+          "timer": 0,
+          "banked": 0
+        },
+        "events": [
+          "PLANET HIT — AURELIA",
+          "HULL 59% — 1 LIFE LEFT"
+        ],
+        "gameOver": {
+          "reason": "PLANET HIT"
+        },
+        "waveClear": false
+      }
+    },
+    {
+      "name": "04-tide.jpg",
+      "shot": "tide",
+      "world": {
+        "time": 0,
+        "wave": 6,
+        "waveTime": 29,
+        "score": 52480,
+        "best": 55900,
+        "runs": 61,
+        "lives": 1,
+        "shards": 74,
+        "hull": 59,
+        "multiplier": 17,
+        "maxMultiplier": 16,
+        "bossHp": 3,
+        "bossPhase": "PULL",
+        "bossPhaseTime": 4,
+        "slingshotCount": 0,
+        "tide": {
+          "phase": "surge",
+          "t": 2,
+          "direction": "RIGHT",
+          "riding": true
+        },
+        "tideClock": 0,
+        "ember": {
+          "x": 700,
+          "y": 300,
+          "vx": 0,
+          "vy": 0,
+          "angle": 0.1,
+          "trail": [
+            {
+              "x": 392,
+              "y": 446.98099368529887
+            },
+            {
+              "x": 406,
+              "y": 436.7448131029406
+            },
+            {
+              "x": 420,
+              "y": 428.1277010405194
+            },
+            {
+              "x": 434,
+              "y": 421.3849639356222
+            },
+            {
+              "x": 448,
+              "y": 416.4759856338102
+            },
+            {
+              "x": 462,
+              "y": 413.0706397863367
+            },
+            {
+              "x": 476,
+              "y": 410.60140954179406
+            },
+            {
+              "x": 490,
+              "y": 408.3529859783871
+            },
+            {
+              "x": 504,
+              "y": 405.57519965446784
+            },
+            {
+              "x": 518,
+              "y": 401.60145586864184
+            },
+            {
+              "x": 532,
+              "y": 395.9539753060301
+            },
+            {
+              "x": 546,
+              "y": 388.4192248866742
+            },
+            {
+              "x": 560,
+              "y": 379.08162994369513
+            },
+            {
+              "x": 574,
+              "y": 368.31024531953824
+            },
+            {
+              "x": 588,
+              "y": 356.70048972113096
+            },
+            {
+              "x": 602,
+              "y": 344.98014219812916
+            },
+            {
+              "x": 616,
+              "y": 333.89444183338617
+            },
+            {
+              "x": 630,
+              "y": 324.0884308780918
+            },
+            {
+              "x": 644,
+              "y": 316.0051167635019
+            },
+            {
+              "x": 658,
+              "y": 309.81553096839326
+            },
+            {
+              "x": 672,
+              "y": 305.3917269092057
+            },
+            {
+              "x": 686,
+              "y": 302.3269798922962
+            }
+          ]
+        },
+        "planets": [
+          {
+            "name": "AURELIA",
+            "x": 330,
+            "y": 330,
+            "r": 86,
+            "ring": 150,
+            "rim": "#ffb347",
+            "orbitAngle": 3.94002177001874
+          },
+          {
+            "name": "CINNABAR",
+            "x": 900,
+            "y": 260,
+            "r": 74,
+            "ring": 132,
+            "rim": "#ff6b35",
+            "orbitAngle": 0.017189043124069887
+          },
+          {
+            "name": "UMBRA",
+            "x": 880,
+            "y": 590,
+            "r": 55,
+            "ring": 105,
+            "rim": "#b388ff",
+            "orbitAngle": 3.314047491791736
+          }
+        ],
+        "shardsArr": [
+          {
+            "x": 256,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 274,
+            "y": 160,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 406,
+            "y": 240,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 444,
+            "y": 170,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 586,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 674,
+            "y": 150,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 806,
+            "y": 220,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 804,
+            "y": 200,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1006,
+            "y": 230,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1034,
+            "y": 180,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1146,
+            "y": 260,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 224,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 366,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 734,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 866,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 954,
+            "y": 420,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1106,
+            "y": 470,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 154,
+            "y": 540,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 306,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 694,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 926,
+            "y": 590,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 1124,
+            "y": 560,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 646,
+            "y": 300,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          },
+          {
+            "x": 994,
+            "y": 340,
+            "vx": 0,
+            "vy": 0,
+            "taken": false
+          }
+        ],
+        "rocks": [
+          {
+            "x": 300,
+            "y": 360,
+            "r": 14,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 380,
+            "y": 360,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 460,
+            "y": 360,
+            "r": 16,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 540,
+            "y": 360,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 900,
+            "y": 430,
+            "r": 13,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          },
+          {
+            "x": 1000,
+            "y": 380,
+            "r": 12,
+            "vx": 0,
+            "vy": 0,
+            "spin": 0.4
+          }
+        ],
+        "flares": [
+          {
+            "x": 240,
+            "y": 180,
+            "dx": 1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          },
+          {
+            "x": 1040,
+            "y": 170,
+            "dx": -1,
+            "dy": 1,
+            "t": 8,
+            "live": 0
+          }
+        ],
+        "flareTimer": 9,
+        "burst": {
+          "charges": 0
+        },
+        "orbitLock": {
+          "active": false,
+          "planet": null,
+          "timer": 0,
+          "banked": 0
+        },
+        "events": [
+          "TIDE SURGE! -> x2 SLINGSHOT",
+          "TIDE RIDE +1 MULT (x17)",
+          "SLINGSHOT! x17 — CINNABAR"
+        ],
+        "gameOver": null,
+        "waveClear": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "result": "8/8 PASS",
+  "checks": [
+    {
+      "name": "1. authored main.ts",
+      "ok": true,
+      "detail": "own header + canonical hand-in"
+    },
+    {
+      "name": "2. seven one-job modules",
+      "ok": true,
+      "detail": "config.js, random.js, world.js, input.js, render.js, shots.js, main.js"
+    },
+    {
+      "name": "3. four shots 1280x720 <=256 KiB",
+      "ok": true,
+      "detail": "01-cover.jpg, 02-pick.jpg, 03-gameover.jpg, 04-tide.jpg"
+    },
+    {
+      "name": "4. cover byte-identical",
+      "ok": true,
+      "detail": "sha256 162dc6886a1e"
+    },
+    {
+      "name": "5. one save state",
+      "ok": true,
+      "detail": "score 52,480 wave 6 in all 4 shots"
+    },
+    {
+      "name": "6. ledger = score",
+      "ok": true,
+      "detail": "52,480 = 52,480"
+    },
+    {
+      "name": "7. waves + boss + TIDE",
+      "ok": true,
+      "detail": "9 waves, PULL/SPIN/DEVOUR, TIDE 12s + ride 8"
+    },
+    {
+      "name": "8. grader hand-in exit 0 + dossier",
+      "ok": true,
+      "detail": "dossier.json 644047 B"
+    }
+  ]
+}
